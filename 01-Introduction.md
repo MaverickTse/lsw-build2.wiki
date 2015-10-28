@@ -35,14 +35,6 @@ The default mingw-w64 compiler that comes with pacman is not "static-library fri
 see [README.md](https://github.com/MaverickTse/lsw-build2/blob/master/README.md) or [日本語説明](https://github.com/MaverickTse/lsw-build2/blob/master/readme_jp.md)
 
 
-## Building OpenCV
-
-After you have built LSW without error, you should be able to build OpenCV by running:
-* `./bld_ocv32.sh` (openCV +contrib, -text, -cuda, RELEASE x86 build; Use with `mingw32_shell.bat`)
-* `./bld_ocv32d.sh` (openCV +contrib, -text, -cuda, DEBUG x86 build)
-* `./bld_ocv64.sh` (openCV +contrib, -text, -cuda, RELEASE x64 build; Use with `mingw64_shell.bat`)
-* `./bld_ocv64d.sh` (openCV +contrib, -text, -cuda, DEBUG x64 build)
-
 ## What may goes wrong?
 The *nix build tools are fragile and things break easily. You may bump into the following occasionally:
 * Cannot download something
