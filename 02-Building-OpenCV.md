@@ -9,7 +9,11 @@ After you have built LSW without error, you should be able to build OpenCV by ru
 
 A 7-zip archive around 20MB will be generated for easy distribution.
 
-List of DLLs generated (28 Oct, 2015):
+## Rebuild/update
+
+The script will perform `make clean` before `git pull`. Nevertheless, if you doubt anything went wrong, just delete the ./ocv(32/64)(d) folders and run the script again.
+
+### List of DLLs generated (28 Oct, 2015):
 * libopencv_adas300.dll
 * libopencv_aruco300.dll
 * libopencv_bgsegm300.dll
