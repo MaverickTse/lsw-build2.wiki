@@ -48,8 +48,8 @@ The *nix build tools are fragile and things break easily. You may bump into the 
 * Wait for 3 days and try again with CLEAN MSYS2 installation (i.e. run the VBscript again). If problem persist, open an [ISSUE](https://github.com/MaverickTse/lsw-build2/issues) here. If you can also find out the FIRST ERROR and report back, that will be a great help.
 
 * Clean up your (System) PATH variable
-
 * try in a Virtual machine
+* If you know how to fix, submit a patch
 
 DO REPORT if you find a problem lasting for more than 3 days.
 
