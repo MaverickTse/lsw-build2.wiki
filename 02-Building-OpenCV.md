@@ -9,6 +9,17 @@ After you have built LSW without error, you should be able to build OpenCV by ru
 
 A 7-zip archive around 20MB will be generated for easy distribution.
 
+## "--enable-make-install" option
+
+You can run ``make install`` after building by specifying the ``--enable-make-install`` command line argument.
+
+After that, You can use like this.
+
+```sh
+g++ `pkg-config OpenCV --cflags --libs` a.cpp #Release build
+g++ `pkg-config OpenCVd --cflags --libs` a.cpp #Debug build
+```
+
 ## Rebuild/update
 
 The script will perform `make clean` before `git pull`. Nevertheless, if you doubt anything went wrong, just delete the ./ocv(32/64)(d) folders and run the script again.
