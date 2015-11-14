@@ -11,7 +11,12 @@ A 7-zip archive around 20MB will be generated for easy distribution.
 
 ## "--enable-make-install" option
 
-You can run ``make install`` after building by specifying the ``--enable-make-install`` command line argument.
+The scripts by default do not run ``make install`` but run ``make package`` instead. To enable ``make install`` while __allowing the release build and debug build to coexist__, run the script with an extra option:
+
+```sh
+./bld_ocv_32.sh --enable-make-install
+./bld_ocv_32d.sh --enable-make-install
+```
 
 After that, You can use like this.
 
@@ -19,6 +24,8 @@ After that, You can use like this.
 g++ `pkg-config OpenCV --cflags --libs` a.cpp #Release build
 g++ `pkg-config OpenCVd --cflags --libs` a.cpp #Debug build
 ```
+
+Note that manually running ``make install`` will not allow coexistence of both builds due to name conflict of pkg-config file.
 
 ## Rebuild/update
 
